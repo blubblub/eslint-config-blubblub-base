@@ -45,7 +45,8 @@
     "jest": "^28.1.0"
   },
   "resolutions": {
-    "**/minimist": "^1.2.6"
+    "**/minimist": "^1.2.6",
+    "node-releases": "2.0.44"
   },
   "peerDependencies": {
     "eslint": "^8.4.0"
